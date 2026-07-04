@@ -45,34 +45,28 @@ class Queue {
 
 const myQueue = new Queue;
 
-myQueue.enqueue('cat');
-myQueue.enqueue('dog');
-myQueue.enqueue('hamster');
-console.log(myQueue.readQueue());
-
-myQueue.dequeue();
-console.log(myQueue.readQueue());
-
-myQueue.enqueue('bird');
-myQueue.enqueue('fish');
-console.log(myQueue.readQueue());
-
-myQueue.dequeue();
-myQueue.dequeue();
-console.log(myQueue.readQueue());
-
-myQueue.dequeue();
-console.log(myQueue.dequeue());
-console.log(myQueue.dequeue());
-console.log(myQueue.readQueue());
-
-myQueue.enqueue('car');
-myQueue.enqueue('boat');
-console.log(myQueue.readQueue());
-
-myQueue.clearQueue();
-console.log(myQueue.readQueue());
-
-myQueue.enqueue('plane');
-myQueue.enqueue('kite');
-console.log(myQueue.readQueue());
+//example inputs
+// myQueue.enqueue('cat');
+// myQueue.enqueue('dog');
+// myQueue.enqueue('hamster');
+// console.log(myQueue.readQueue());
+// myQueue.dequeue();
+// console.log(myQueue.readQueue());
+// myQueue.enqueue('bird');
+// myQueue.enqueue('fish');
+// console.log(myQueue.readQueue());
+// myQueue.dequeue();
+// myQueue.dequeue();
+// console.log(myQueue.readQueue());
+// myQueue.dequeue();
+// console.log(myQueue.dequeue());
+// console.log(myQueue.dequeue());
+// console.log(myQueue.readQueue());
+// myQueue.enqueue('car');
+// myQueue.enqueue('boat');
+// console.log(myQueue.readQueue());
+// myQueue.clearQueue();
+// console.log(myQueue.readQueue());
+// myQueue.enqueue('plane');
+// myQueue.enqueue('kite');
+// console.log(myQueue.readQueue());

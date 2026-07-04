@@ -32,27 +32,23 @@ class Stack {
 
 const myStack = new Stack();
 
-myStack.add(3);
-myStack.add(2);
-myStack.add(1);
-
-console.log('check myStack:', myStack.readStack());
-console.log('check myStack size:', myStack.stackSize());
-
-myStack.pop();
-console.log('check myStack:', myStack.readStack());
-console.log('check myStack size:', myStack.stackSize());
-
-myStack.pop();
-myStack.pop();
-console.log('check myStack:', myStack.readStack());
-console.log('check myStack size:', myStack.stackSize());
-
-console.log(myStack.pop());
-
-myStack.add(4);
-myStack.add(5);
-console.log('check myStack:', myStack.readStack());
-myStack.clearStack();
-console.log('check myStack:', myStack.readStack());
-console.log('check myStack size:', myStack.stackSize());
+//example inputs
+// myStack.add(3);
+// myStack.add(2);
+// myStack.add(1);
+// console.log('check myStack:', myStack.readStack());
+// console.log('check myStack size:', myStack.stackSize());
+// myStack.pop();
+// console.log('check myStack:', myStack.readStack());
+// console.log('check myStack size:', myStack.stackSize());
+// myStack.pop();
+// myStack.pop();
+// console.log('check myStack:', myStack.readStack());
+// console.log('check myStack size:', myStack.stackSize());
+// console.log(myStack.pop());
+// myStack.add(4);
+// myStack.add(5);
+// console.log('check myStack:', myStack.readStack());
+// myStack.clearStack();
+// console.log('check myStack:', myStack.readStack());
+// console.log('check myStack size:', myStack.stackSize());
