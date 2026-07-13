@@ -42,6 +42,20 @@ class BinarySearchTree {
       }
     }
   };
+
+  search(root, value) {
+    if(!root) {
+      return false;
+    } else {
+      if(root.value === value) {
+        return true;
+      } else if (value < root.value) {
+        return this.search(root.left, value);
+      } else {
+        return this.search(root.right, value);
+      }
+    }
+  };
 };
 
 const myBST = new BinarySearchTree();
@@ -51,5 +65,11 @@ myBST.insert(5);
 myBST.insert(3);
 myBST.insert(15);
 myBST.insert(7);
-
 console.log(JSON.stringify(myBST));
+
+console.log(myBST.search(myBST.root, 10));
+console.log(myBST.search(myBST.root, 3));
+console.log(myBST.search(myBST.root, 15));
+console.log(myBST.search(myBST.root, 7));
+console.log(myBST.search(myBST.root, 14));
+console.log(myBST.search(myBST.root, 6));
