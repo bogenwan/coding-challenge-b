@@ -100,7 +100,21 @@ class BinarySearchTree {
     }
   };
 
+  min(root) {
+    if(root.left === null) {
+      return root.value;
+    } else {
+      return this.min(root.left);
+    }
+  };
 
+  max(root) {
+    if(root.right === null) {
+      return root.value;
+    } else {
+      return this.max(root.right);
+    }
+  };
 };
 
 const myBST = new BinarySearchTree();
@@ -124,3 +138,6 @@ myBST.insert(7);
 // myBST.postOrderTraversal(myBST.root);
 
 // myBST.breathFirstTraversal(myBST.root);
+
+// console.log(myBST.min(myBST.root));
+// console.log(myBST.max(myBST.root));
