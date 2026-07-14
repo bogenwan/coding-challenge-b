@@ -1,0 +1,21 @@
+{
+  "name": "coding-challenge-b",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Build data structures and solving algorithm problems.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bogenwan/coding-challenge-b.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/bogenwan/coding-challenge-b/issues"
+  },
+  "homepage": "https://github.com/bogenwan/coding-challenge-b#readme"
+}

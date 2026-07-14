@@ -1,3 +1,5 @@
+import Queue from '../Queue/index.js';
+
 class Node {
   constructor(value) {
     this.value = value;
@@ -56,6 +58,49 @@ class BinarySearchTree {
       }
     }
   };
+
+  //Depth first search, there is 3 way to traverse
+  preOrderTraversal(root) {
+    if(root) {
+      console.log(root.value);
+      this.preOrderTraversal(root.left);
+      this.preOrderTraversal(root.right);
+    }
+  };
+
+  inOrderTraversal(root) {
+    if(root) {
+      this.preOrderTraversal(root.left);
+      console.log(root.value);
+      this.preOrderTraversal(root.right);
+    }
+  };
+
+  postOrderTraversal(root) {
+    if(root) {
+      this.postOrderTraversal(root.left);
+      this.postOrderTraversal(root.right);
+      console.log(root.value);
+    }
+  };
+
+  //breadth first search
+  breathFirstTraversal(root) {
+    let queue = new Queue();
+    queue.enqueue(root);
+    while(!queue.isEmpty()) {
+      let dequeuedRoot = queue.dequeue();
+      console.log(dequeuedRoot.value);
+      if(dequeuedRoot.left) {
+        queue.enqueue(dequeuedRoot.left);
+      }
+      if(dequeuedRoot.right) {
+        queue.enqueue(dequeuedRoot.right);
+      }
+    }
+  };
+
+
 };
 
 const myBST = new BinarySearchTree();
@@ -65,11 +110,17 @@ myBST.insert(5);
 myBST.insert(3);
 myBST.insert(15);
 myBST.insert(7);
-console.log(JSON.stringify(myBST));
+// console.log(JSON.stringify(myBST));
 
-console.log(myBST.search(myBST.root, 10));
-console.log(myBST.search(myBST.root, 3));
-console.log(myBST.search(myBST.root, 15));
-console.log(myBST.search(myBST.root, 7));
-console.log(myBST.search(myBST.root, 14));
-console.log(myBST.search(myBST.root, 6));
+// console.log(myBST.search(myBST.root, 10));
+// console.log(myBST.search(myBST.root, 3));
+// console.log(myBST.search(myBST.root, 15));
+// console.log(myBST.search(myBST.root, 7));
+// console.log(myBST.search(myBST.root, 14));
+// console.log(myBST.search(myBST.root, 6));
+
+// myBST.preOrderTraversal(myBST.root);
+// myBST.inOrderTraversal(myBST.root);
+// myBST.postOrderTraversal(myBST.root);
+
+// myBST.breathFirstTraversal(myBST.root);
