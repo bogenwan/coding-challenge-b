@@ -101,6 +101,7 @@ class BinarySearchTree {
   };
 
   min(root) {
+    console.log(root);
     if(root.left === null) {
       return root.value;
     } else {
@@ -115,6 +116,44 @@ class BinarySearchTree {
       return this.max(root.right);
     }
   };
+
+  delete(root, value) {
+    console.log('beginning root', root);
+    this.root = this._recursiveDeleteNode(root, value);
+  };
+
+  _recursiveDeleteNode(root, value) {
+    if(root === null) {
+      return root;
+    } else if(value < root.value) {
+      root.left = this._recursiveDeleteNode(root.left, value);
+      return root;
+    } else if(value > root.value) {
+      root.right = this._recursiveDeleteNode(root.right, value);
+      return root;
+    } else {
+      //Now value is not more or less then, so it is the correct node
+
+      //If left and right node is null then just delete and return
+      if(root.left === null && root.right === null) {
+        root = null;
+        return root;
+      }
+      //If node has 1 child, we need to set the single child node to the current node
+      if(root.left === null) {
+        root = root.right;
+        return root;
+      }
+      if(root.right === null) {
+        root = root.left;
+        return root;
+      }
+      const minSuccessorNodeValue = this.min(root.right);
+      root.value = minSuccessorNodeValue;
+      root.right = this._recursiveDeleteNode(root.right, root.value);
+    }
+    return root;
+  }
 };
 
 const myBST = new BinarySearchTree();
@@ -124,6 +163,9 @@ myBST.insert(5);
 myBST.insert(3);
 myBST.insert(15);
 myBST.insert(7);
+myBST.insert(17);
+myBST.insert(14);
+myBST.insert(16);
 // console.log(JSON.stringify(myBST));
 
 // console.log(myBST.search(myBST.root, 10));
@@ -141,3 +183,8 @@ myBST.insert(7);
 
 // console.log(myBST.min(myBST.root));
 // console.log(myBST.max(myBST.root));
+
+// myBST.delete(myBST.root, 3);
+// myBST.delete(myBST.root, 7);
+// myBST.delete(myBST.root, 15);
+// console.log(JSON.stringify(myBST));
