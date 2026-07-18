@@ -1,4 +1,4 @@
-class Queue {
+export default class Queue {
   constructor() {
     this.storage = {};
     this.tailTracker = 0;
@@ -35,6 +35,10 @@ class Queue {
 
   readQueue() {
     return this.storage;
+  };
+
+  isEmpty() {
+    return this.totalLength === 0;
   };
 
   clearQueue() {
