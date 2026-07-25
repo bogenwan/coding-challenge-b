@@ -101,7 +101,6 @@ class BinarySearchTree {
   };
 
   min(root) {
-    console.log(root);
     if(root.left === null) {
       return root.value;
     } else {
@@ -118,7 +117,6 @@ class BinarySearchTree {
   };
 
   delete(root, value) {
-    console.log('beginning root', root);
     this.root = this._recursiveDeleteNode(root, value);
   };
 
@@ -158,14 +156,14 @@ class BinarySearchTree {
 
 const myBST = new BinarySearchTree();
 
-myBST.insert(10);
-myBST.insert(5);
-myBST.insert(3);
-myBST.insert(15);
-myBST.insert(7);
-myBST.insert(17);
-myBST.insert(14);
-myBST.insert(16);
+// myBST.insert(10);
+// myBST.insert(5);
+// myBST.insert(3);
+// myBST.insert(15);
+// myBST.insert(7);
+// myBST.insert(17);
+// myBST.insert(14);
+// myBST.insert(16);
 // console.log(JSON.stringify(myBST));
 
 // console.log(myBST.search(myBST.root, 10));
